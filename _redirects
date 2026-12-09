@@ -1,1 +1,11 @@
-/* /index.html 200
+# Phase 2: Monirent has moved to Monis. Rules are matched top to bottom.
+
+# Keep the internal orders page working (served by the app).
+/orders  /index.html  200
+
+# The home page exists as a file, so it needs a forced (!) redirect.
+/  https://www.monis.rent/locations/chiang-mai?utm_source=monirent&utm_medium=referral&utm_campaign=rebrand  301!
+
+# Everything else (old shop pages, cart, checkout, bookmarks). Not forced, so
+# real files such as /assets/*, robots.txt and sitemap.xml are still served.
+/*  https://www.monis.rent/locations/chiang-mai?utm_source=monirent&utm_medium=referral&utm_campaign=rebrand  301
