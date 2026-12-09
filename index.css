@@ -1546,3 +1546,134 @@ span {
 .page-indicator {
   font-weight: 500;
 }
+
+/* ===== Moved to Monis page ===== */
+.moved-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 0;
+  box-sizing: border-box;
+  color: #213547;
+}
+.moved-card {
+  width: 100%;
+  max-width: 560px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(17, 24, 39, 0.08);
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-sizing: border-box;
+}
+.moved-brands {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+.moved-old-logo {
+  height: 40px;
+  width: auto;
+  opacity: 0.55;
+}
+.moved-arrow {
+  font-size: 1.5rem;
+  color: #6b7280;
+}
+.moved-new-logo {
+  height: 34px;
+  width: auto;
+}
+.moved-title {
+  font-size: 1.75rem;
+  margin: 0 0 0.75rem;
+  color: #111827;
+}
+.moved-subtitle {
+  margin: 0 0 1.75rem;
+  color: #4b5563;
+  font-size: 1.05rem;
+}
+.moved-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.9rem 1.5rem;
+  border-radius: 10px;
+  background-color: #0071e3;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+.moved-cta:hover {
+  background-color: #005bb5;
+  color: #fff;
+}
+.moved-cta:focus-visible,
+.moved-stay-btn:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+.moved-countdown {
+  margin: 0.9rem 0 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+.moved-stay-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: #0071e3;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.moved-divider {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 2rem 0 1.5rem;
+}
+.moved-existing h2 {
+  font-size: 1.1rem;
+  margin: 0 0 0.5rem;
+  color: #111827;
+}
+.moved-existing p {
+  margin: 0 0 1rem;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+.moved-socials {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.moved-socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #374151;
+}
+.moved-socials a:hover {
+  background-color: #f9fafb;
+}
+@media (max-width: 480px) {
+  .moved-card {
+    padding: 2rem 1.25rem;
+  }
+  .moved-title {
+    font-size: 1.4rem;
+  }
+}
